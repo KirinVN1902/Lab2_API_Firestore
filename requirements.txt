@@ -1,0 +1,12 @@
+# --- Backend (FastAPI & Firebase) ---
+fastapi
+uvicorn[standard]
+firebase-admin
+pydantic
+pydantic-settings
+python-dotenv
+
+# --- Frontend (Streamlit & Auth) ---
+streamlit
+requests
+requests-oauthlib

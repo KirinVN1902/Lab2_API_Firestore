@@ -1,0 +1,61 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# --- Environment & Secrets ---
+.env
+.env.*
+!.env.example
+secrets.toml
+**/.streamlit/secrets.toml
+
+# --- Firebase & Key files ---
+*.json
+!architecture.json
+!package.json
+!tsconfig.json
+
+# --- OS specific ---
+.DS_Store
+Thumbs.db
+
+# --- IDE specific ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Project Specific ---
+# Bỏ qua các file key của Firebase trong backend
+backend/*.json
