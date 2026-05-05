@@ -1,0 +1,22 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+
+# --- Secrets & Environment ---
+.env
+.env.*
+!.env.example
+
+# --- Firebase / Credentials ---
+*.json
+!architecture.json
+!package.json
+
+# --- OS & IDE ---
+.DS_Store
+.vscode/
+.idea/
