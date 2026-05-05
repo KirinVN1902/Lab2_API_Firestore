@@ -100,5 +100,5 @@ Người dùng chọn nút "Đăng xuất" ở góc trên cùng bên trái của
 * Sẽ cập nhật sau...
 
 ## 5. Video demo:
-
+[Link video demo](https://youtu.be/5ItGI__5j6o)
 
