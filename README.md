@@ -96,7 +96,7 @@ Người dùng có thể xóa chi tiêu bằng cách ấn vào nút "Xóa" (bi�
 Người dùng chọn nút "Đăng xuất" ở góc trên cùng bên trái của màn hình để đăng xuất.
 
 
-**Các tính năng khác: ** 
+**Các tính năng khác:** 
 * Sẽ cập nhật sau...
 
 ## 5. Video demo:
